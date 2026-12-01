@@ -1,0 +1,4 @@
+# superfucked.xyz is infrastructure only (game connect hosts, panel, status, music).
+# The web root sends people to KILLSWITCH. Subdomains are separate hostnames and are not affected.
+# 302, not 301: KILLSWITCH may move to its own domain later, and browsers cache 301s forever.
+/*  https://killswitch-gg.pages.dev/  302
